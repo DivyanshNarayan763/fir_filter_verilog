@@ -1,0 +1,19 @@
+# Simulation files
+*.vcd
+*.wlf
+*.fsdb
+
+# Logs and temporary files
+*.log
+*.jou
+*.tmp
+*.bak
+
+# Tool-generated junk
+*.str
+*.cmd
+*.pb
+
+# OS files
+.DS_Store
+Thumbs.db
