@@ -38,6 +38,7 @@ The filter operates in three selectable modes:
 ## Synthesis & Layout
 
 * Timing and area reports included
+* Synthesis generated using Cadence Genus
 * Layout generated using Cadence Innovus
 
 ## Tools Used
@@ -48,5 +49,9 @@ The filter operates in three selectable modes:
 
 ## Future Improvements
 
+* Validate filter frequency response using MATLAB to obtain magnitude and phase characteristics
+* Compare theoretical and implemented filter responses for LPF, HPF, and BPF modes
+* Integrate coefficient generation and analysis workflow between MATLAB and Verilog design
+* Improve verification by including frequency-domain analysis in addition to time-domain simulation
 * Parameterizable filter coefficients
 * Optimization for timing and power
