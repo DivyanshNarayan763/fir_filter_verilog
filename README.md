@@ -33,7 +33,7 @@ The filter operates in three selectable modes:
 
 ## Simulation Results
 
-![Waveform](docs/simulation/fir_waveform_output.png)
+![Waveform](docs/simulation/top_module_simul.png)
 
 ## Synthesis & Layout
 
